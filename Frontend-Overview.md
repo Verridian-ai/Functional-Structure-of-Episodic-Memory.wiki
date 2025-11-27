@@ -34,6 +34,23 @@ graph TB
     API --> M0
 ```
 
+## UI Screenshot
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/Verridian-ai/Functional-Structure-of-Episodic-Memory/master/assets/images/LAW%20OS%20SCREEN.png" alt="LAW OS Interface" width="100%">
+
+*The LAW OS interface featuring a 3D knowledge graph visualization with thousands of interconnected legal entities, sidebar navigation, and canvas panel.*
+</div>
+
+**Key Features Visible:**
+- **3D Knowledge Graph**: Interactive visualization of legal entities and relationships
+- **Sidebar**: Project management and navigation
+- **Canvas Panel**: Document artifact viewer
+- **Bottom Toolbar**: Quick actions (Find Precedents, Review Contract, Draft Letter, Explain Status)
+- **Message Input**: Natural language query interface
+
+---
+
 ## Tech Stack
 
 | Technology | Version | Purpose |
