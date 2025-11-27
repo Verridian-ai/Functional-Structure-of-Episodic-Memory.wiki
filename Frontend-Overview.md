@@ -17,8 +17,8 @@ graph TB
     end
 
     subgraph "Pages"
-        Home[/ - Chat Interface]
-        Viz[/visualize - 3D Graph]
+        Home["/ - Chat Interface"]
+        Viz["/visualize - 3D Graph"]
     end
 
     subgraph "External"
